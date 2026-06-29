@@ -1,0 +1,123 @@
+{
+  "frameCount": 16,
+  "columns": 4,
+  "rows": 4,
+  "frameWidth": 923,
+  "frameHeight": 641,
+  "sheetWidth": 3692,
+  "sheetHeight": 2564,
+  "frames": [
+    {
+      "index": 0,
+      "x": 0,
+      "y": 0,
+      "width": 923,
+      "height": 641
+    },
+    {
+      "index": 1,
+      "x": 923,
+      "y": 0,
+      "width": 923,
+      "height": 641
+    },
+    {
+      "index": 2,
+      "x": 1846,
+      "y": 0,
+      "width": 923,
+      "height": 641
+    },
+    {
+      "index": 3,
+      "x": 2769,
+      "y": 0,
+      "width": 923,
+      "height": 641
+    },
+    {
+      "index": 4,
+      "x": 0,
+      "y": 641,
+      "width": 923,
+      "height": 641
+    },
+    {
+      "index": 5,
+      "x": 923,
+      "y": 641,
+      "width": 923,
+      "height": 641
+    },
+    {
+      "index": 6,
+      "x": 1846,
+      "y": 641,
+      "width": 923,
+      "height": 641
+    },
+    {
+      "index": 7,
+      "x": 2769,
+      "y": 641,
+      "width": 923,
+      "height": 641
+    },
+    {
+      "index": 8,
+      "x": 0,
+      "y": 1282,
+      "width": 923,
+      "height": 641
+    },
+    {
+      "index": 9,
+      "x": 923,
+      "y": 1282,
+      "width": 923,
+      "height": 641
+    },
+    {
+      "index": 10,
+      "x": 1846,
+      "y": 1282,
+      "width": 923,
+      "height": 641
+    },
+    {
+      "index": 11,
+      "x": 2769,
+      "y": 1282,
+      "width": 923,
+      "height": 641
+    },
+    {
+      "index": 12,
+      "x": 0,
+      "y": 1923,
+      "width": 923,
+      "height": 641
+    },
+    {
+      "index": 13,
+      "x": 923,
+      "y": 1923,
+      "width": 923,
+      "height": 641
+    },
+    {
+      "index": 14,
+      "x": 1846,
+      "y": 1923,
+      "width": 923,
+      "height": 641
+    },
+    {
+      "index": 15,
+      "x": 2769,
+      "y": 1923,
+      "width": 923,
+      "height": 641
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "frameCount": 4,
+  "columns": 2,
+  "rows": 2,
+  "frameWidth": 65,
+  "frameHeight": 65,
+  "sheetWidth": 130,
+  "sheetHeight": 130,
+  "frames": [
+    {
+      "index": 0,
+      "x": 0,
+      "y": 0,
+      "width": 65,
+      "height": 65
+    },
+    {
+      "index": 1,
+      "x": 65,
+      "y": 0,
+      "width": 65,
+      "height": 65
+    },
+    {
+      "index": 2,
+      "x": 0,
+      "y": 65,
+      "width": 65,
+      "height": 65
+    },
+    {
+      "index": 3,
+      "x": 65,
+      "y": 65,
+      "width": 65,
+      "height": 65
+    }
+  ]
+}
